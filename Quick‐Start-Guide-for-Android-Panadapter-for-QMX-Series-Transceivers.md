@@ -18,6 +18,8 @@ image below; from QRP Labs GroupsIO post #167889, from Ivars Ivansons,
 13 April 2026). \[should we ask permission from Ivars to use his
 image?\]
 
+<img width="692" height="757" alt="image" src="https://github.com/user-attachments/assets/1196185b-76f8-482c-94c6-212bb91dfa17" />
+
 This guide is not intended to support advanced settings or software
 design, but simply to get you started. It will be stored here: \[link to
 Wiki page\] and will be occasionally updated.
@@ -56,6 +58,8 @@ Wiki page\] and will be occasionally updated.
 > You can simply download the latest and greatest; it will automatically
 > over-write the previous version. \[Vojtech, Is this true?\]
 
+<img width="70" height="62" alt="image" src="https://github.com/user-attachments/assets/2334a6be-fe71-4cf8-8933-33db22063b55" />
+
 ***Connecting your Android Device to QMX***
 
 1.  Turn Android device on, connect USB data cable between device and
@@ -76,6 +80,8 @@ Wiki page\] and will be occasionally updated.
 
 The image below shows screen elements of the IAK app when active, with
 menu open.
+
+<img width="1485" height="755" alt="image" src="https://github.com/user-attachments/assets/aa123e62-8bbe-4bc8-a8b4-00d8d23150af" />
 
 Legend:
 
