@@ -51,8 +51,7 @@ Wiki page\] and will be occasionally updated.
 > Follow the prompts during download. This icon appear should appear on
 > your device:
 >
-> <img src="Pictures/10000001000000460000003E1020DBA8.png"
-> style="width:0.7291in;height:0.6457in" />
+> <img width="70" height="62" alt="image" src="https://github.com/user-attachments/assets/2334a6be-fe71-4cf8-8933-33db22063b55" />
 >
 > All SDR++ iak app (IAK app) releases are stored here:
 >
@@ -61,7 +60,6 @@ Wiki page\] and will be occasionally updated.
 > You can simply download the latest and greatest; it will automatically
 > over-write the previous version. \[Vojtech, Is this true?\]
 
-<img width="70" height="62" alt="image" src="https://github.com/user-attachments/assets/2334a6be-fe71-4cf8-8933-33db22063b55" />
 
 ***Connecting your Android Device to QMX***
 
