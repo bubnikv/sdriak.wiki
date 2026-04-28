@@ -81,7 +81,11 @@ Wiki page\] and will be occasionally updated.
 The image below shows screen elements of the IAK app when active, with
 menu open.
 
-<img width="1485" height="755" alt="image" src="https://github.com/user-attachments/assets/26e314a0-6047-4ef1-8df8-80a4ef99372a" />
+<img
+  src="https://github.com/user-attachments/assets/26e314a0-6047-4ef1-8df8-80a4ef99372a"
+  alt="image"
+  style="width:100%; height:auto;"
+/>
 
 Legend:
 
