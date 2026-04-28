@@ -18,7 +18,10 @@ image below; from QRP Labs GroupsIO post #167889, from Ivars Ivansons,
 13 April 2026). \[should we ask permission from Ivars to use his
 image?\]
 
-<img width="692" height="757" alt="image" src="https://github.com/user-attachments/assets/1196185b-76f8-482c-94c6-212bb91dfa17" />
+<img src="https://github.com/user-attachments/assets/1196185b-76f8-482c-94c6-212bb91dfa17" />
+  alt="image"
+  style="width:100%; height:auto;"
+/>
 
 This guide is not intended to support advanced settings or software
 design, but simply to get you started. It will be stored here: \[link to
