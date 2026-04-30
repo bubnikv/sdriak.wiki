@@ -54,8 +54,7 @@ and will be occasionally updated.
 >
 > [*https://github.com/bubnikv/SDRPlusPlus-iak/releases*](https://github.com/bubnikv/SDRPlusPlus-iak/releases)
 >
-> You can simply download the latest and greatest; it will automatically
-> over-write the previous version. \[Vojtech, Is this true?\]
+> You can simply download the latest and greatest.
 
 
 ***Connecting your Android Device to QMX***
