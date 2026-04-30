@@ -1,6 +1,6 @@
 *Quick-Start Guide for Android Panadapter for QMX Series Transceivers*
 
-Version: 1.0 Date last modified: 20 April 2026.
+Version: 1.1 Date last modified: 30 April 2026.
 
 Compiled by Scott Schillereff VA7SNJ; reviewed by Vojtěch Bubník OK1IAK
 and Peter Dittus HB9EBE.
@@ -15,8 +15,7 @@ spectrum (typically part of an amateur radio band).
 The main value of this is to utilize a common cell phone to show a ham
 band waterfall and provide a speaker for your QMX/QMX+ transceiver (see
 image below; from QRP Labs GroupsIO post #167889, from Ivars Ivansons,
-13 April 2026). \[should we ask permission from Ivars to use his
-image?\]
+13 April 2026). 
 
 <img src="https://github.com/user-attachments/assets/1196185b-76f8-482c-94c6-212bb91dfa17"
   alt="image"
@@ -24,16 +23,14 @@ image?\]
 />
 
 This guide is not intended to support advanced settings or software
-design, but simply to get you started. It will be stored here: \[link to
-Wiki page\] and will be occasionally updated.
+design, but simply to get you started. It will be stored here: https://github.com/bubnikv/SDRPlusPlus-iak/wiki
+and will be occasionally updated.
 
 ***Hardware Needed***
 
 - Any Android device (new or old). Android versions: For android 7.1 and
   older, you will need to *enable developer mode* and then *disable USB
-  audio routing in developer menu* to hear audio from your phone. \[do
-  we need specific steps to find developer menu, or assume the user is
-  savvy enough to find themselves?\]
+  audio routing in developer menu* to hear audio from your phone. 
 - USB-C (male) to USB-C (male) *data* cable. Must use data cable, not
   just any charging cable. (Optional: it helps to have one end at
   right-angle to snug into side of QMX case).
@@ -66,8 +63,7 @@ Wiki page\] and will be occasionally updated.
 1.  Turn Android device on, connect USB data cable between device and
     QMX USB ports, and click the IAK app icon on device.
 2.  Turn QMX on. On Android device, give the IAK app the requested
-    permission when the pop-up window appears. \[should we include a
-    screen capture here?\]
+    permission when the pop-up window appears. 
 3.  Within the IAK app, open menu (click horizontal lines symbol in
     upper left corner). Touch and pull the right side line of menu to
     make wider, if desired.
@@ -140,94 +136,6 @@ Legend:
 19. **dB range of signals** – adjust to -100 to -150 dB using max/min
     sliders to show traces.
 
-***Menu Rows and Parameters***
+For the many other settings possible, please see the SDR++ manual at: 
+https://www.sdrpp.org/manual.pdf.
 
-The following summarizes *required* settings, *optional* choices, and
-things you can *ignore* for *basic panadapter use* with QMX. Revised or
-advanced settings may be noted in future versions of this guide.
-
-*Source*
-
-- Required: **QMX** source; Sync VFO turned **ON**.
-- Optional: n/a
-- Can ignore: all rest
-
-*Radio*
-
-- Required: \[not clear what the blue check mark means by “Radio”. Is
-  this required?\]; pick a **mode** (e.g., CW)
-- Optional: Bandwidth (can toggle value (Hz) up (+) or down (-) by
-  touch, or edit by touching number and going into editor screen; Tone
-  Frequency (audio Hz; adjust same way as for Bandwidth).
-- Can ignore: all rest
-
-*Frequency Manager*
-
-- Required: none
-- Optional: n/a
-- Can ignore: all rest
-
-*Band Plan*
-
-- Required: none
-- Optional: choose band plan based on where you operate, or choose
-  “General”; Position (choose where you would like band bar to display
-  on the screen (14 above)), touch to ENABLE
-- Can ignore: all rest
-
-*Display*
-
-- Required: enable Show Waterfall
-- Optional: Full Waterfall Update \[not sure what this means, but seems
-  worthwhile 😊)
-- Can ignore: all rest
-
-*Module Manager*
-
-- Required: none
-- Optional: n/a
-- Can ignore: all rest
-
-*System*
-
-- Required: none
-- Optional: enable Restart Radio on Resume \[not sure what this does; is
-  this required?\]; Keep Alive (choose preferred option); Dim Screen and
-  Screen Off (choose preferred times)
-- Can ignore: n/a
-
-*Theme*
-
-- Required: none
-- Optional: choose preferred colour scheme
-- Can ignore: all rest
-
-*VFO Color* \[I have no idea what this does\]
-
-- Required: none
-- Optional: choose preferred colour scheme
-- Can ignore: n/a
-
-*Recorder*
-
-- Required: none
-- Optional: choose recording settings if desired
-- Can ignore: all rest
-
-*Sinks \[*I have no idea what this means\]
-
-- Required: none
-- Optional: n/a
-- Can ignore: all rest
-
-*Rigctl Server \[*I have no idea what this does\]
-
-- Required: none
-- Optional: n/a
-- Can ignore: all rest
-
-*Debug*
-
-- Required: none
-- Optional: n/a
-- Can ignore: all rest.
