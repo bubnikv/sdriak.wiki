@@ -86,10 +86,10 @@ menu open.
 Legend:
 
 1.  **Menu icon** – touch to open/close menu. Note: to change width of
-    menu, click and drag vertical boundary line (highlighted as vertical
+    menu, touch and drag vertical boundary line (highlighted as vertical
     yellow line) left or right.
 2.  **Menu row** – touch symbol to expand/shrink submenu rows
-3.  **Menu row slider** - click and drag to show rows
+3.  **Menu row slider** - touch and drag to show rows
 4.  **Play/Stop button** – touch square to start play; touch triangle to
     pause/stop.
 5.  **Speaker on/off** – touch to toggle IAK app audio on/off.
@@ -126,7 +126,7 @@ Legend:
     example during solar storm, so no signals showing; just cosmic
     hash). Useful to quickly find signals on a band. *Note*: balance of
     screen space between the upper spectrum and lower waterfall can be
-    adjusted by clicking and dragging horizontal boundary line
+    adjusted by touching and dragging horizontal boundary line
     (highlighted as yellow horizontal line) up or down.
 18. **Frequency indicator line** – red line showing current active
     frequency. Can move by touching area of interest on spectrum (red
