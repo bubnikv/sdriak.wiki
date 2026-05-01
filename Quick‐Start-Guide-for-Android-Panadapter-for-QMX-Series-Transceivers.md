@@ -8,7 +8,7 @@ and Peter Dittus HB9EBE.
 ***Purpose***
 
 This guide provides basic instructions for configuring an Andoid device
-(e.g., cell phone or table) as a panadaptor (panoramic adapter) to
+(e.g., cell phone or tablet) as a panadaptor (panoramic adapter) to
 graphically display signals and waterfall record over a chosen frequency
 spectrum (typically part of an amateur radio band).
 
@@ -22,8 +22,7 @@ image below; from QRP Labs GroupsIO post #167889, from Ivars Ivansons,
   style="width:100%; height:auto;"
 />
 
-This guide is not intended to support advanced settings or software
-design, but simply to get you started. It will be stored here: https://github.com/bubnikv/SDRPlusPlus-iak/wiki
+This guide is not intended to provide suggestions for advanced settings but, rather, the basic steps to get you started. It will be stored here: https://github.com/bubnikv/SDRPlusPlus-iak/wiki
 and will be occasionally updated.
 
 ***Hardware Needed***
@@ -60,16 +59,15 @@ and will be occasionally updated.
 ***Connecting your Android Device to QMX***
 
 1.  Turn Android device on, connect USB data cable between device and
-    QMX USB ports, and click the IAK app icon on device.
+    QMX USB ports, and tap the IAK icon on device to start the app.
 2.  Turn QMX on. On Android device, give the IAK app the requested
     permission when the pop-up window appears. 
-3.  Within the IAK app, open menu (click horizontal lines symbol in
-    upper left corner). Touch and pull the right side line of menu to
-    make wider, if desired.
+3.  Within the IAK app, open menu (tap three-line "burger" symbol in
+    upper left corner).
 
-> Under Source, select **QMX** (from drop-down menu); click Sync VFO to
-> **ON.** The Device line should show **QMX USB** (you are connected!).
-> If it shows **Not connected** (in white font), this means your USB
+> Under Source, select **QMX** (from drop-down menu); tap Sync VFO to
+> **ON.** The Device line should show **QMX USB** (in green; means you are connected!).
+> If it shows **Not connected** (in white), this means your USB
 > cable is not a data cable, or has a bad connection.
 
 ***Layout of IAK App Screen***
@@ -85,14 +83,14 @@ menu open.
 
 Legend:
 
-1.  **Menu icon** – touch to open/close menu. Note: to change width of
+1.  **Menu icon** – tap to open/close menu. Note: to change width of
     menu, touch and drag vertical boundary line (highlighted as vertical
     yellow line) left or right.
-2.  **Menu row** – touch symbol to expand/shrink submenu rows
+2.  **Menu row** – tap symbol to expand/shrink submenu rows
 3.  **Menu row slider** - touch and drag to show rows
-4.  **Play/Stop button** – touch square to start play; touch triangle to
+4.  **Play/Stop button** – tap square to start play; tap triangle to
     pause/stop.
-5.  **Speaker on/off** – touch to toggle IAK app audio on/off.
+5.  **Speaker on/off** – tap to toggle IAK app audio on/off.
 6.  **Volume control** – drag to right for louder audio from Android
     device. *Note*: QMX and IAK app audio circuits are completely
     separate. For example, where you want to listen silently, you could
