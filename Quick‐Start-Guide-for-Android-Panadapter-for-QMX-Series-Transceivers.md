@@ -41,8 +41,8 @@ and will be occasionally updated.
   steps to do this).
 - Enable QMX IQ mode (QMX Menu\> System Config\> IQ Mode\> ENABLED).
 - Download the SDR panadapter app onto your Android device from here:
-  **https://github.com/bubnikv/SDRPlusPlusiak/releases/download/nightly/sdrpp_arm_release.apk**
-  .
+
+https://github.com/bubnikv/SDRPlusPlus-iak/releases/download/v1.2.2-beta/sdrpp-iak-1.2.2-beta-android-arm.apk
 
 > Follow the prompts during download. This icon appear should appear on
 > your device:
