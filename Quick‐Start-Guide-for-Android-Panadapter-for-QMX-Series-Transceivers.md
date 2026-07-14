@@ -39,7 +39,7 @@ and will be occasionally updated.
 
 - Update your QMX with latest firmware (see QMX Operating Manual for
   steps to do this).
-- Enable QMX IQ mode (QMX Menu\> System Config\> IQ Mode\> ENABLED).
+- The app automatically sets QMX into I/Q mode; there is no need to manually set it.
 - Download the SDR panadapter app onto your Android device from here:
 
 https://github.com/bubnikv/SDRPlusPlus-iak/releases/download/v1.2.2-beta/sdrpp-iak-1.2.2-beta-android-arm.apk
