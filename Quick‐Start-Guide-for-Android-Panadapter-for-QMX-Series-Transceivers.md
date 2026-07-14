@@ -32,7 +32,7 @@ and will be occasionally updated.
   audio routing in developer menu* to hear audio from your phone. 
 - USB-C (male) to USB-C (male) *data* cable. Must use data cable, not
   just any charging cable. (Optional: it helps to have one end at
-  right-angle to snug into side of QMX case).
+  right-angle to snug into side of QMX case). If you are using an older android device with a USB micro-b connector, you must use an OTG adapter cable to force the phone/tablet into USB host mode, otherwise it will not connect to QMX.
 - QRP Labs QMX (any band configuration) or QMX+ transceiver.
 
 ***Firmware/Software Needed***
